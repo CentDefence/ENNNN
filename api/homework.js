@@ -20,7 +20,7 @@ module.exports = async (req, res) => {
     const taskId = String(id || '');
     if (!/^\d{1,16}$/.test(taskId) || typeof text !== 'string' || text.length > 4000) return res.status(400).json({ error: 'bad submission' });
     if (!text.trim() && !file) return res.status(400).json({ error: 'empty submission' });
-    if (file && (typeof file.name !== 'string' || file.name.length > 120 || typeof file.type !== 'string' || file.type.length > 100 || typeof file.data !== 'string' || !/^data:[^;,]+;base64,/.test(file.data) || file.data.length > 1300000 || +file.size > 900 * 1024)) return res.status(400).json({ error: 'bad file' });
+    if (file && (typeof file.name !== 'string' || file.name.length > 120 || typeof file.type !== 'string' || file.type.length > 100 || typeof file.data !== 'string' || !/^data:[^;,]+;base64,/.test(file.data) || file.data.length > 1300000 || +file.size > 10 * 1024 * 1024)) return res.status(400).json({ error: 'bad file' });
     const [raw] = await pipe([['HGET', 'eiu:homework', taskId]]);
     if (!raw) return res.status(404).json({ error: 'task not found' });
     const task = JSON.parse(raw);
