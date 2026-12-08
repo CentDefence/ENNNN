@@ -460,7 +460,7 @@ async function noteToPdf(id, btn) {
   const n = notes.find(x => x.id === id); if (!n) return;
   const old = btn && btn.textContent; if (btn) { btn.disabled = true; btn.textContent = "Готую PDF…"; }
   const box = document.createElement("div");
-  box.className = "npdf"; box.style.cssText = "position:fixed;left:-10000px;top:0";
+  box.className = "npdf";
   box.innerHTML = "<h1>" + esc(n.title) + "</h1>" + nrender(n.body);
   document.body.appendChild(box);
   try {
@@ -471,7 +471,7 @@ async function noteToPdf(id, btn) {
       pagebreak: {mode: ["css", "legacy"], avoid: ["h3", "li", ".ntip", "p"]}}).from(box).save();
     toast("PDF збережено");
   } catch (e) { toast("Не вдалося створити PDF. Спробуй кнопку «Друк» і обери «Зберегти як PDF»"); }
-  box.remove(); if (btn) { btn.disabled = false; btn.textContent = old; }
+  if (btn) { btn.disabled = false; btn.textContent = old; }
 }
 const noteCard = n => `<div class="aiw"><button class="ncard" data-go="notes/${n.id}"><b>${esc(n.title)}</b><small>${n.ai ? "AI" : "Моя"} · ${day(n.ts)}${n.topic ? " · " + esc(n.topic) : ""}</small></button>
   <button class="aid" data-act="ndel" data-id="${n.id}" aria-label="Видалити конспект">${ic("trash")}</button></div>`;
