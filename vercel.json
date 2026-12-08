@@ -1,0 +1,25 @@
+{
+  "outputDirectory": "public",
+  "rewrites": [
+    { "source": "/learn", "destination": "/learn/index.html" },
+    {
+      "source": "/diary",
+      "destination": "/diary/index.html"
+    },
+    {
+      "source": "/tests",
+      "destination": "/tests/index.html"
+    }
+  ],
+  "functions": {
+    "api/ai.js": {
+      "maxDuration": 30
+    },
+    "api/quiz.js": {
+      "maxDuration": 60
+    },
+    "api/notes.js": {
+      "maxDuration": 60
+    }
+  }
+}
