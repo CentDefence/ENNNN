@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="uk"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Тренування | EnglishInUA</title>
+<link rel="icon" type="image/png" href="/favicon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--b1:#2f6bff;--b2:#27b6ff;--tx:#10213f;--mut:#6b7c99;--bd:#dbe6fb;--bg:#f5f9ff;--card:#fff;--ok:#1fa971;--no:#e5484d;--lv:#9aa7bd;--lv2:#2f6bff;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root{--tx:#e8f0ff;--mut:#8da0c4;--bd:#223457;--bg:#0b1426;--card:#111d36;color-scheme:dark}}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.45 Manrope,system-ui,sans-serif}
+button,input,select,textarea{font:inherit;color:inherit}
+svg.i{width:22px;height:22px;fill:none;stroke:url(#g1);stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0;transition:transform .25s}
+.app{display:flex;min-height:100vh}
+.side{width:248px;flex-shrink:0;position:sticky;top:0;height:100vh;overflow-y:auto;padding:18px 12px;display:flex;flex-direction:column;gap:3px;background:radial-gradient(circle at 0 0,#dbe9ff,transparent 55%),var(--card);border-right:1px solid var(--bd)}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:18px;margin:0 6px 22px}
+.lg{width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,var(--b2),var(--b1));display:grid;place-items:center}
+.lg svg{width:60%;fill:none;stroke:#fff;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.nav{display:flex;align-items:center;gap:11px;border:0;background:none;padding:10px 12px;border-radius:12px;cursor:pointer;font-weight:700;font-size:14px;text-align:left;color:var(--tx);text-decoration:none;transition:background .25s}
+.nav:hover{background:#2f6bff14}.nav:hover svg.i,.card:hover>.ic svg.i,.sc:hover svg.i{stroke:url(#g2);transform:scale(1.12)}
+.nav.on{background:linear-gradient(90deg,#2f6bff22,transparent);color:var(--b1)}
+.me{margin-top:auto;display:flex;align-items:center;gap:10px;padding:10px 8px;font-weight:700}
+.me b{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--b2),var(--b1));color:#fff;display:grid;place-items:center}
+.me small{display:block;color:var(--mut);font-weight:500;font-size:12px}
+.main{flex:1;min-width:0}
+.top{display:flex;gap:10px;flex-wrap:wrap;padding:12px 26px}
+.tb{border:1px solid var(--bd);background:var(--card);border-radius:10px;padding:9px 14px;cursor:pointer;font-weight:700;font-size:13px;text-decoration:none;color:var(--tx);transition:.25s}
+.tb:hover{border-color:var(--b1);color:var(--b1);transform:translateY(-1px)}
+.pr{background:linear-gradient(135deg,var(--b2),var(--b1));color:#fff!important;border-color:transparent}
+.pr:hover{filter:brightness(1.08)}
+.sem{background:linear-gradient(90deg,#cfe3ff,#e6f6ff);color:#10213f;padding:16px 26px;font-weight:800}
+.pg{padding:24px 26px;max-width:980px;animation:up .35s ease both}
+@keyframes up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+h1{margin:0 0 6px;font-size:26px;font-weight:700}h1 em{font-style:normal;color:var(--b1)}
+.sub{color:var(--mut);margin:0 0 18px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:18px;margin-bottom:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.sc{display:flex;gap:12px;align-items:center;text-align:left;cursor:pointer;border:1px solid var(--bd);background:var(--card);border-radius:16px;padding:16px;transition:.25s}
+.sc:hover{border-color:var(--b1);transform:translateY(-3px);box-shadow:0 12px 26px #2f6bff26}
+.sc .ic{width:46px;height:46px;border-radius:14px;background:linear-gradient(135deg,#e3efff,#d4f1ff);display:grid;place-items:center;flex-shrink:0}
+.sc b{display:block}.sc small{color:var(--mut)}
+.bar{height:14px;border-radius:9px;background:var(--bd);overflow:hidden;margin:10px 0 6px}
+.bar i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,var(--lv),var(--lv2));transition:width .8s cubic-bezier(.2,.8,.2,1)}
+.row{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.big{font-size:32px;font-weight:800;line-height:1}
+.mut{color:var(--mut);font-size:13px}
+.meds{display:flex;gap:10px;flex-wrap:wrap}
+.md{width:92px;text-align:center;font-size:11px;font-weight:700;color:var(--mut)}.md svg{width:54px;height:60px}.md.off svg{filter:grayscale(1);opacity:.35}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px}
+.st{background:var(--bg);border-radius:12px;padding:12px}.st b{display:block;font-size:22px}
+.fc{min-height:210px;display:grid;place-items:center;text-align:center;cursor:pointer;border-radius:20px;border:1px solid var(--bd);background:linear-gradient(160deg,var(--card),#e8f2ff22);padding:24px;transition:.25s}
+.fc:hover{border-color:var(--b1)}.fc .w{font-size:30px;font-weight:800}.fc .ex{color:var(--mut);margin-top:8px;font-style:italic}
+.act{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}.act .tb{flex:1;padding:13px}
+.no{color:var(--no)}.ok{color:var(--ok)}
+.chat{height:420px;overflow-y:auto;display:flex;flex-direction:column;gap:8px;padding:6px}
+.m{max-width:80%;padding:10px 14px;border-radius:16px;white-space:pre-wrap}.m.u{align-self:flex-end;background:linear-gradient(135deg,var(--b2),var(--b1));color:#fff;border-bottom-right-radius:4px}.m.a{background:var(--bg);border:1px solid var(--bd);border-bottom-left-radius:4px}
+.inp{width:100%;border:1px solid var(--bd);background:var(--card);border-radius:12px;padding:11px 13px;outline:0}.inp:focus{border-color:var(--b1)}
+textarea.inp{min-height:130px;resize:vertical}
+.rd{line-height:2;font-size:17px}.rd .w{cursor:pointer;border-radius:5px;padding:1px 0;transition:.2s}.rd .w:hover{background:#2f6bff22;color:var(--b1)}
+.pop{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);width:min(440px,92vw);z-index:9;box-shadow:0 18px 50px #2f6bff40}
+.hide{display:none!important}
+.stu{display:flex;align-items:center;gap:12px;padding:10px 0;border-top:1px solid var(--bd)}.stu:first-child{border-top:0}
+.toast{position:fixed;top:16px;left:50%;transform:translateX(-50%);background:linear-gradient(135deg,var(--b2),var(--b1));color:#fff;padding:10px 18px;border-radius:12px;font-weight:700;z-index:20;animation:up .3s}
+@media(max-width:820px){.app{flex-direction:column}.side{width:100%;height:auto;position:static;flex-direction:row;overflow-x:auto;padding:10px;border-right:0}.brand,.me{display:none}.nav{white-space:nowrap}.pg,.top,.sem{padding-left:14px;padding-right:14px}}
+@media print{.side,.top,.sem,.act,.noprint{display:none!important}.pg{max-width:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#27b6ff"/><stop offset="1" stop-color="#2f6bff"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f6bff"/><stop offset="1" stop-color="#6a4bff"/></linearGradient></defs></svg>
+<div class="app">
+<aside class="side">
+<div class="brand"><div class="lg"><svg viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/></svg></div>EnglishInUA</div>
+<div id="nav"></div>
+<div class="me"><b>Ю</b><div>Юля<small>Учениця</small></div></div>
+</aside>
+<div class="main">
+<div class="top"><a class="tb" href="/">← Головна</a><a class="tb" href="/diary/">Щоденник</a><a class="tb" href="/tests/">Перейти до тестів</a></div>
+<div class="sem">Тренування · рівні, повторення й практика</div>
+<div class="pg" id="pg"></div>
+</div></div>
+<script>
+const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const IC={home:'<path d="m3 11 9-8 9 8"/><path d="M5 10v10h14V10"/>',cards:'<rect x="3" y="6" width="14" height="14" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/>',chat:'<path d="M4 5h16v11H9l-5 4V5Z"/><path d="M8 9h8M8 12h5"/>',book:'<path d="M5 4.5A2.5 2.5 0 0 1 7.5 2H20v18H7.5A2.5 2.5 0 0 0 5 22z"/><path d="M9 7h7M9 11h7"/>',report:'<path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/>',mic:'<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/>',spk:'<path d="M4 9v6h4l5 4V5L8 9H4Z"/><path d="M16 9a4 4 0 0 1 0 6"/>',plus:'<path d="M12 5v14M5 12h14"/>',coffee:'<path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9Z"/><path d="M17 10h2a2 2 0 0 1 0 4h-2M8 3v3M12 3v3"/>',plane:'<path d="M3 13l18-9-6 17-3-7-9-1Z"/>',brief:'<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V4h6v3M3 13h18"/>',bag:'<path d="M5 8h14l-1 12H6L5 8Z"/><path d="M9 8a3 3 0 0 1 6 0"/>',med:'<path d="M12 3v18M3 12h18"/>',bed:'<path d="M3 18V6M3 14h18v4M21 14v-2a3 3 0 0 0-3-3h-7v5"/>'};
+const ico=n=>`<svg class="i" viewBox="0 0 24 24">${IC[n]}</svg>`;
+const PAGES=[['home','home','Огляд'],['srs','cards','Повторення слів'],['dlg','chat','Діалоги'],['read','book','Читання'],['rep','report','Звіт для батьків']];
+$('nav').innerHTML=PAGES.map(p=>`<button class="nav" data-p="${p[0]}">${ico(p[1])}${p[2]}</button>`).join('');
+const LV=[['Новачок',0,'#9aa7bd'],['Бронза',50,'#c9803f'],['Срібло',150,'#8fa0b8'],['Золото',350,'#e8b21f'],['Платина',650,'#1fb5c9'],['Діамант',1000,'#4f6dff'],['Легенда',1500,'#b24bff']];
+const day=(d=new Date())=>new Date(d.getTime()-d.getTimezoneOffset()*6e4).toISOString().slice(0,10);
+let T={xp:0,srs:{},log:[]};try{T=Object.assign(T,JSON.parse(localStorage.getItem('eiu_train')||'{}'))}catch{}
+const saveT=()=>{try{localStorage.setItem('eiu_train',JSON.stringify(T))}catch{}};
+let G={},VOC=[];
+function toast(t){const e=document.createElement('div');e.className='toast';e.textContent=t;document.body.appendChild(e);setTimeout(()=>e.remove(),2200)}
+function addXP(n,k){const before=lvl().i;T.log.push({d:day(),k,x:n});T.xp+=n;saveT();toast('+'+n+' XP');if(lvl().i>before)setTimeout(()=>toast('Новий рівень: '+lvl().n),2300)}
+const gradeXP=()=>Object.values(G).reduce((s,v)=>s+(+v.g>0?+v.g*5:0),0);
+const total=()=>gradeXP()+T.xp;
+function lvl(){const x=total();let i=0;LV.forEach((l,k)=>{if(x>=l[1])i=k});const c=LV[i],n=LV[i+1];return{i,n:c[0],c:c[2],x,next:n,nc:n?n[2]:c[2],pct:n?Math.min(100,(x-c[1])/(n[1]-c[1])*100):100}}
+const medal=(c,t='')=>`<svg viewBox="0 0 54 60"><path d="M16 2h8l5 16h-9zM38 2h-8l-5 16h9z" fill="${c}" opacity=".55"/><circle cx="27" cy="38" r="17" fill="${c}"/><circle cx="27" cy="38" r="12" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="2"/><path d="m27 31 2.2 4.6 5 .7-3.6 3.5.9 5-4.5-2.4-4.5 2.4.9-5-3.6-3.5 5-.7z" fill="#fff"/></svg>`;
+function streak(){const ds=new Set(T.log.map(l=>l.d));let n=0,d=new Date();if(!ds.has(day(d)))d.setDate(d.getDate()-1);while(ds.has(day(d))){n++;d.setDate(d.getDate()-1)}return n}
+const learned=()=>Object.values(T.srs).filter(s=>s.step>=4).length;
+async function load(){
+  try{const l=JSON.parse(localStorage.getItem('eiu_v2')||'null');if(l){G=l.G||{};VOC=l.VOC||[]}}catch{}
+  try{const r=await fetch('/api/state',{cache:'no-store'});if(r.ok){const j=await r.json(),pj=o=>{const x={};for(const k in o||{}){try{x[k]=JSON.parse(o[k])}catch{}}return x};G=pj(j.grades);VOC=Object.values(pj(j.vocab))}}catch{}
+  go(location.hash.slice(1)||'home')}
+function setLv(){const l=lvl();document.documentElement.style.setProperty('--lv',l.c);document.documentElement.style.setProperty('--lv2',l.nc)}
+function go(p){if(!PAGES.some(x=>x[0]===p))p='home';location.hash=p;document.querySelectorAll('.nav').forEach(b=>b.classList.toggle('on',b.dataset.p===p));setLv();({home,srs,dlg,read,rep})[p]();$('pg').style.animation='none';$('pg').offsetHeight;$('pg').style.animation=''}
+$('nav').onclick=e=>{const b=e.target.closest('.nav');if(b)go(b.dataset.p)};
+/* ---------- Огляд ---------- */
+function home(){const l=lvl(),ach=[['Перші 50 XP',total()>=50],['Серія 3 дні',streak()>=3],['10 слів вивчено',learned()>=10],['Розмова',T.log.some(x=>x.k==='dlg')],['Читач',T.log.some(x=>x.k==='read')],['Золото',l.i>=3]];
+ $('pg').innerHTML=`<h1>Привіт, <em>Юля</em></h1><p class="sub">Заробляй XP за оцінки й тренування та відкривай нові рівні.</p>
+ <div class="card"><div class="row"><div class="meds" style="gap:0"><div class="md" style="width:auto">${medal(l.c)}</div></div><div style="flex:1;min-width:200px"><div class="mut">Поточний рівень</div><div class="big" style="color:${l.c}">${l.n}</div>
+ <div class="bar"><i style="width:${l.pct}%"></i></div><div class="mut">${l.x} XP${l.next?` · до рівня «${l.next[0]}» ще ${l.next[1]-l.x} XP`:' · максимальний рівень'}</div></div></div></div>
+ <div class="stats" style="margin-bottom:14px"><div class="st"><b>${gradeXP()}</b><span class="mut">XP за оцінки</span></div><div class="st"><b>${T.xp}</b><span class="mut">XP за тренування</span></div><div class="st"><b>${streak()}</b><span class="mut">днів поспіль</span></div><div class="st"><b>${learned()}</b><span class="mut">слів вивчено</span></div></div>
+ <div class="card"><b>Рівні</b><div class="meds" style="margin-top:8px">${LV.map((x,i)=>`<div class="md ${i>l.i?'off':''}">${medal(x[2])}${x[0]}<br>${x[1]} XP</div>`).join('')}</div></div>
+ <div class="card"><b>Медалі</b><div class="meds" style="margin-top:8px">${ach.map(a=>`<div class="md ${a[1]?'':'off'}">${medal('#2f8bff')}${a[0]}</div>`).join('')}</div></div>
+ <div class="grid">${[['srs','cards','Повторення слів','Картки зі словничка'],['dlg','chat','Діалоги','Рольові сценарії'],['read','book','Читання','Переклад по натисканню']].map(c=>`<button class="sc" onclick="go('${c[0]}')"><span class="ic">${ico(c[1])}</span><span><b>${c[2]}</b><small>${c[3]}</small></span></button>`).join('')}</div>
+ <div class="card" style="margin-top:14px"><b>Учні</b>${['Юля'].map(n=>`<div class="stu"><div class="me" style="padding:0"><b>${n[0]}</b></div><div style="flex:1"><b>${n}</b><div class="mut">${l.n} · ${l.x} XP</div></div><div class="medal" style="width:34px">${medal(l.c)}</div></div>`).join('')}</div>`}
+/* ---------- SRS ---------- */
+const INT=[1,3,7,14,30];let Q=[],cur=null,shown=false;
+const due=()=>VOC.filter(w=>{const s=T.srs[w.id];return !s||s.due<=Date.now()});
+function srs(){Q=due();const nw=VOC.filter(w=>!T.srs[w.id]).length;
+ $('pg').innerHTML=`<h1>Повторення <em>слів</em></h1><p class="sub">Інтервали 1, 3, 7, 14 днів. Якщо забула, слово повернеться швидше.</p>
+ <div class="stats" style="margin-bottom:14px"><div class="st"><b>${Q.length}</b><span class="mut">на сьогодні</span></div><div class="st"><b>${nw}</b><span class="mut">нових</span></div><div class="st"><b>${learned()}</b><span class="mut">вивчено</span></div><div class="st"><b>${VOC.length}</b><span class="mut">у словничку</span></div></div><div id="card"></div>`;next()}
+function next(){const c=$('card');if(!VOC.length){c.innerHTML='<div class="card mut">Словничок порожній. Додай слова в щоденнику або на сторінці «Читання».</div>';return}
+ if(!Q.length){c.innerHTML='<div class="card"><b>Усе повторено на сьогодні.</b><div class="mut">Повертайся завтра за новими картками.</div></div>';return}
+ cur=Q[0];shown=false;c.innerHTML=`<div class="fc" id="fc"><div><div class="w">${esc(cur.word)}</div><div class="mut" style="margin-top:8px">Натисни, щоб побачити переклад</div></div></div><div class="act hide" id="ac"><button class="tb no" onclick="rate(0)">Не пам'ятаю</button><button class="tb pr" onclick="rate(1)">Пам'ятаю</button></div>`;
+ $('fc').onclick=()=>{if(shown)return;shown=true;$('fc').innerHTML=`<div><div class="mut">${esc(cur.word)}</div><div class="w">${esc(cur.translation)}</div>${cur.example?`<div class="ex">${esc(cur.example)}</div>`:''}</div>`;$('ac').classList.remove('hide')}}
+function rate(ok){const s=T.srs[cur.id]||{step:0};if(ok){s.step=Math.min(5,s.step+1);s.due=Date.now()+INT[s.step-1]*864e5;addXP(5,'srs')}else{s.step=0;s.due=Date.now()+6e5;Q.push(cur)}
+ T.srs[cur.id]=s;saveT();Q.shift();next()}
+/* ---------- AI ---------- */
+async function ai(messages,voice){const r=await fetch('/api/ai',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({messages,voice:!!voice})});const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.error||'Помилка AI');return j.text||j.reply||j.answer||''}
+/* ---------- Діалоги ---------- */
+const SC=[['coffee','Кафе','Ти офіціант у кафе. Прийми замовлення.'],['plane','Аеропорт','Ти співробітник реєстрації в аеропорту.'],['brief','Співбесіда','Ти інтерв’юер на співбесіді на роботу для підлітка.'],['bag','Магазин','Ти продавець у магазині одягу.'],['med','Лікар','Ти лікар, який розпитує про самопочуття.'],['bed','Готель','Ти адміністратор готелю на рецепції.']];
+let H=[],rec=null,talk=true;
+function dlg(){$('pg').innerHTML=`<h1>Діалог-<em>тренажер</em></h1><p class="sub">Обери сценарій і говори або пиши англійською. AI поправить помилки.</p><div class="grid" id="scs">${SC.map((s,i)=>`<button class="sc" data-i="${i}"><span class="ic">${ico(s[0])}</span><span><b>${s[1]}</b><small>Рольова гра</small></span></button>`).join('')}</div><div id="chatbox"></div>`;
+ $('scs').onclick=e=>{const b=e.target.closest('.sc');if(b)start(+b.dataset.i)}}
+function start(i){const s=SC[i];H=[{role:'user',text:`Рольова гра. ${s[2]} Говори лише англійською, коротко (1-2 речення), став запитання. Якщо я помиляюсь, після відповіді додай коротку поправку українською в дужках. Почни розмову першим.`}];
+ $('chatbox').innerHTML=`<div class="card" style="margin-top:14px"><div class="row" style="justify-content:space-between"><b>${s[1]}</b><label class="mut"><input type="checkbox" id="tk" ${talk?'checked':''}> озвучувати</label></div><div class="chat" id="chat"></div><div class="row" style="margin-top:10px;flex-wrap:nowrap"><input class="inp" id="mi" placeholder="Напиши англійською"><button class="tb" id="mic" title="Мікрофон">${ico('mic')}</button><button class="tb pr" id="sd">Надіслати</button></div></div>`;
+ $('tk').onchange=e=>{talk=e.target.checked;if(!talk)speechSynthesis.cancel()};$('sd').onclick=send;$('mi').onkeydown=e=>{if(e.key==='Enter')send()};$('mic').onclick=mic;turn()}
+function bub(t,c){const d=document.createElement('div');d.className='m '+c;d.textContent=t;$('chat').appendChild(d);$('chat').scrollTop=1e9;return d}
+async function turn(){const w=bub('...','a');try{const t=await ai(H,true);w.textContent=t;H.push({role:'model',text:t});if(talk&&window.speechSynthesis){speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t.replace(/\([^)]*\)/g,''));u.lang='en-US';speechSynthesis.speak(u)}}catch(e){w.textContent=e.message}}
+function send(){const v=$('mi').value.trim();if(!v)return;$('mi').value='';bub(v,'u');H.push({role:'user',text:v});addXP(3,'dlg');turn()}
+function mic(){const R=window.SpeechRecognition||window.webkitSpeechRecognition;if(!R)return toast('Браузер не підтримує голос');if(rec){rec.stop();return}rec=new R();rec.lang='en-US';rec.onresult=e=>{$('mi').value=e.results[0][0].transcript;send()};rec.onend=()=>{rec=null};rec.start()}
+/* ---------- Читання ---------- */
+let RT='',pend=null;
+function read(){$('pg').innerHTML=`<h1>Читання з <em>перекладом</em></h1><p class="sub">Встав текст або попроси AI написати під твій рівень. Натисни слово, щоб побачити переклад.</p>
+ <div class="card"><textarea class="inp" id="rt" placeholder="Встав англійський текст"></textarea><div class="act"><button class="tb pr" id="rg">Читати</button><select class="tb" id="rl"><option>A1</option><option>A2</option><option selected>B1</option><option>B2</option><option>C1</option></select><input class="inp" id="rtp" placeholder="Тема для AI-тексту" style="flex:2"><button class="tb" id="ra">Написати AI</button></div></div><div class="card rd hide" id="out"></div>`;
+ $('rg').onclick=()=>show($('rt').value);$('ra').onclick=async()=>{const t=$('rtp').value.trim()||'a day at school';$('ra').textContent='...';try{const x=await ai([{role:'user',text:`Write a short English reading text (about 120 words) on the topic "${t}" at CEFR level ${$('rl').value}. Plain text only, no title.`}]);$('rt').value=x;show(x)}catch(e){toast(e.message)}$('ra').textContent='Написати AI'}}
+function show(t){RT=t;if(!t.trim())return;$('out').classList.remove('hide');$('out').innerHTML=t.split(/([A-Za-z][A-Za-z'’-]*)/).map(p=>/^[A-Za-z]/.test(p)?`<span class="w">${esc(p)}</span>`:esc(p)).join('');addXP(3,'read');
+ $('out').onclick=async e=>{const s=e.target.closest('.w');if(!s)return;const w=s.textContent,sent=(RT.match(new RegExp('[^.!?\\n]*\\b'+w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'\\b[^.!?\\n]*[.!?]?','i'))||[w])[0].trim();
+  pop(`<b>${esc(w)}</b><div class="mut">Перекладаю...</div>`);let tr='';try{tr=(await ai([{role:'user',text:`Translate the English word "${w}" into Ukrainian in the context of: "${sent}". Reply with only the Ukrainian translation, 1-3 words, no punctuation.`}])).trim().replace(/\n.*/s,'').slice(0,100)}catch(er){return pop(`<b>${esc(w)}</b><div class="no">${esc(er.message)}</div><div class="act"><button class="tb" onclick="pop()">Закрити</button></div>`)}
+  pend={word:w.toLowerCase(),translation:tr,example:sent.slice(0,280)};pop(`<b style="font-size:20px">${esc(w)}</b> <span class="mut">— ${esc(tr)}</span><div class="mut" style="margin:6px 0"><i>${esc(sent)}</i></div><div class="act"><button class="tb" onclick="pop()">Закрити</button><button class="tb pr" onclick="addW()">Додати в словничок</button></div>`)}}
+function pop(h){let p=$('pp');if(!h){p&&p.remove();return}if(!p){p=document.createElement('div');p.id='pp';p.className='card pop';document.body.appendChild(p)}p.innerHTML=h}
+async function addW(){if(!pend)return;if(VOC.some(v=>v.word.toLowerCase()===pend.word)){pop();return toast('Це слово вже є')}
+ const it={id:String(Date.now()),...pend};VOC.unshift(it);try{const l=JSON.parse(localStorage.getItem('eiu_v2')||'{}');l.VOC=VOC;localStorage.setItem('eiu_v2',JSON.stringify(l))}catch{}
+ try{await fetch('/api/vocab',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({op:'set',id:it.id,item:it})})}catch{}
+ pop();addXP(4,'read')}
+/* ---------- Звіт ---------- */
+function rep(){const from=day(new Date(Date.now()-6*864e5)),gr=Object.entries(G).filter(([k,v])=>{const d=k.split('|')[1];return d>=from&&+v.g>0}),avg=gr.length?(gr.reduce((s,[,v])=>s+ +v.g,0)/gr.length).toFixed(1):'—',wl=T.log.filter(l=>l.d>=from),xp=wl.reduce((s,l)=>s+l.x,0),days=new Set(wl.map(l=>l.d)).size,l=lvl();
+ const txt=`Тижневий звіт: Юля (${from} — ${day()})\nСередній бал: ${avg} (оцінок: ${gr.length})\nТренувань: ${days} днів з 7, зароблено XP: ${xp}\nВивчено слів: ${learned()}, серія: ${streak()} дн.\nРівень: ${l.n}, усього ${l.x} XP`;
+ $('pg').innerHTML=`<h1>Звіт для <em>батьків</em></h1><p class="sub">Підсумок за останні 7 днів.</p><div class="card"><div class="stats"><div class="st"><b>${avg}</b><span class="mut">середній бал</span></div><div class="st"><b>${gr.length}</b><span class="mut">оцінок</span></div><div class="st"><b>${days}/7</b><span class="mut">днів тренувань</span></div><div class="st"><b>${xp}</b><span class="mut">XP за тиждень</span></div><div class="st"><b>${l.n}</b><span class="mut">рівень</span></div></div>
+ <pre style="white-space:pre-wrap;font:inherit;margin:14px 0 0" class="mut">${esc(txt)}</pre><div class="act"><button class="tb pr" id="cp">Копіювати</button><button class="tb" onclick="print()">Друк / PDF</button></div></div>`;
+ $('cp').onclick=()=>navigator.clipboard.writeText(txt).then(()=>toast('Скопійовано'))}
+load();
+</script></body></html>
