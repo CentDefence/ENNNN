@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="uk"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Уроки | EnglishInUA</title>
+<meta name="theme-color" content="#000000">
+<link rel="icon" type="image/png" href="/favicon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--rb:linear-gradient(90deg,#ff4d4d,#ff9f1c,#ffe14a,#3ddc84,#2ea8ff,#7a5cff,#d946ef);--bg:#000;--card:#0e0e13;--bd:#26262f;--tx:#f4f4f8;--mut:#9a9aae;--ai:#a855f7;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.5 Manrope,system-ui,sans-serif;min-height:100vh}
+body:before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(40% 30% at 10% 0,#ff4d4d22,transparent),radial-gradient(40% 30% at 90% 10%,#7a5cff2a,transparent),radial-gradient(50% 30% at 50% 100%,#2ea8ff22,transparent)}
+button,input,select{font:inherit;color:inherit}
+.wrap{max-width:980px;margin:0 auto;padding:18px 18px 90px}
+.nv{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.pill{border:1px solid var(--bd);background:var(--card);border-radius:999px;padding:8px 14px;font-weight:700;font-size:13px;color:var(--tx);text-decoration:none;transition:.25s}.pill:hover{border-color:#7a5cff;transform:translateY(-1px)}
+h1{margin:0 0 6px;font-size:clamp(28px,6vw,42px);font-weight:800;letter-spacing:-.5px}
+.rbt{background:var(--rb);-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200% 100%;animation:sl 8s linear infinite}
+@keyframes sl{to{background-position:200% 0}}
+.sub{color:var(--mut);margin:0 0 22px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:18px;margin-bottom:16px}
+.types{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin-bottom:14px}
+.ty{--c:#ff4d4d;display:flex;gap:12px;align-items:center;text-align:left;cursor:pointer;border:1px solid var(--bd);background:#14141b;border-radius:14px;padding:12px;transition:.25s}
+.ty .ic{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:color-mix(in srgb,var(--c) 22%,transparent);color:var(--c);flex-shrink:0}
+.ty svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ty small{display:block;color:var(--mut)}.ty[aria-pressed=true]{border-color:var(--c);box-shadow:0 0 0 1px var(--c),0 10px 30px color-mix(in srgb,var(--c) 30%,transparent)}
+.inp{width:100%;border:1px solid var(--bd);background:#14141b;border-radius:12px;padding:12px 14px;outline:0}.inp:focus{border-color:#7a5cff}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}.row>*{flex:1}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}.chips button{border:1px solid var(--bd);background:#14141b;border-radius:999px;padding:5px 11px;font-size:12px;cursor:pointer;color:var(--mut)}.chips button:hover{color:#fff;border-color:#2ea8ff}
+.go{position:relative;border:0;cursor:pointer;border-radius:14px;padding:14px;font-weight:800;color:#fff;background:var(--rb);background-size:200% 100%;animation:sl 6s linear infinite;text-shadow:0 1px 6px #0008}.go:disabled{opacity:.6}
+.tb{border:1px solid var(--bd);background:#14141b;border-radius:10px;padding:9px 14px;cursor:pointer;font-weight:700;font-size:13px;transition:.2s}.tb:hover{border-color:#2ea8ff}
+.out h1{font-size:26px}.out h2{margin:20px 0 6px;font-size:18px;background:var(--rb);-webkit-background-clip:text;background-clip:text;color:transparent;width:fit-content}
+.out ul{margin:6px 0;padding-left:20px}.out blockquote{margin:6px 0;padding:8px 12px;border-left:3px solid #2ea8ff;background:#2ea8ff14;border-radius:0 10px 10px 0}.out p{margin:6px 0}
+details{margin-top:14px;border:1px solid var(--bd);border-radius:12px;padding:10px 14px}summary{cursor:pointer;font-weight:800}
+.sl{display:none;min-height:300px;border-radius:20px;padding:32px;flex-direction:column;justify-content:center;gap:12px;color:#fff;background:linear-gradient(135deg,var(--a),var(--b))}.sl.on{display:flex}
+.sl h2{margin:0;font-size:clamp(24px,5vw,36px)}.sl li{font-size:clamp(16px,2.6vw,21px);margin:6px 0}.sl small{opacity:.85;margin-top:auto}
+.nvs{display:flex;justify-content:space-between;align-items:center;margin-top:12px;color:var(--mut)}
+.hide{display:none!important}.mut{color:var(--mut);font-size:13px}.it{display:flex;gap:10px;align-items:center;padding:9px 0;border-top:1px solid var(--bd)}.it:first-child{border-top:0}.it b{flex:1;cursor:pointer}
+@media print{body{background:#fff;color:#000}body:before,.nv,.noprint,.aiw-b,.aiw-p{display:none!important}.card{border:0}.sl{display:flex!important;break-inside:avoid;min-height:0;margin-bottom:14px}.out h2{color:#000;background:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></head><body>
+<div class="wrap">
+<div class="nv noprint"><a class="pill" href="/">← Головна</a><a class="pill" href="/diary/">Щоденник</a><a class="pill" href="/tests/">Тести</a><a class="pill" href="/trainings/">Тренування</a></div>
+<h1><span class="rbt">Уроки</span></h1>
+<p class="sub">Вибери тему й тип матеріалу: AI підготує конспект, завдання, презентацію або план уроку.</p>
+<div class="card noprint">
+<div class="types" id="ty"></div>
+<input class="inp" id="tp" maxlength="300" placeholder="Тема уроку, наприклад: Present Perfect">
+<div class="chips" id="ch"></div>
+<div class="row"><select class="inp" id="lv" style="flex:0 0 120px"><option>A1</option><option>A2</option><option selected>B1</option><option>B2</option><option>C1</option></select><button class="go" id="gn">Створити</button></div>
+</div>
+<div class="card hide" id="res"><div class="out" id="out"></div><div class="row noprint" id="ac" style="margin-top:14px"><button class="tb" id="cp">Копіювати</button><button class="tb" onclick="print()">Друк / PDF</button><button class="tb" id="sv">Зберегти</button></div></div>
+<div class="card noprint"><b>Мої уроки</b><div id="ls" style="margin-top:8px"></div></div>
+</div>
+<script>
+window.AI_SCOPE='lessons';window.AI_CTX=()=>'Тема уроку: '+($('tp').value||'—')+'; тип: '+TY[cur][1];
+const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const TY={lesson:['#ff4d4d','Конспект уроку','Пояснення й приклади','<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M8 8h8M8 12h6"/>'],tasks:['#ffb020','Завдання','З відповідями','<rect x="4" y="3" width="16" height="18" rx="2"/><path d="m8 9 1.5 1.5L12 8M8 15l1.5 1.5L12 14M14 9h3M14 15h3"/>'],slides:['#3ddc84','Презентація','Слайди до уроку','<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M12 16v4M8 20h8M10.5 8.5v4l3.5-2z"/>'],plan:['#2ea8ff','План уроку','Етапи й час','<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>']};
+let cur='lesson',data=null,sl=0,S=[];try{S=JSON.parse(localStorage.getItem('eiu_lessons')||'[]')}catch{}
+const put=()=>{try{localStorage.setItem('eiu_lessons',JSON.stringify(S.slice(0,30)))}catch{}};
+const toast=t=>{alert(t)};
+$('ty').innerHTML=Object.entries(TY).map(([k,v])=>`<button class="ty" data-k="${k}" style="--c:${v[0]}" aria-pressed="${k===cur}"><span class="ic"><svg viewBox="0 0 24 24">${v[3]}</svg></span><span><b>${v[1]}</b><small>${v[2]}</small></span></button>`).join('');
+$('ty').onclick=e=>{const b=e.target.closest('.ty');if(!b)return;cur=b.dataset.k;document.querySelectorAll('.ty').forEach(x=>x.setAttribute('aria-pressed',x===b))};
+fetch('/api/state',{cache:'no-store'}).then(r=>r.json()).then(j=>{const seen=new Set(),L=Object.values(j.topics||{}).map(v=>{try{const o=JSON.parse(v);return typeof o==='string'?o:(o.topic||o.name||'')}catch{return String(v)}}).filter(x=>x&&x.length<70&&!/не вказано/i.test(x)&&!seen.has(x)&&seen.add(x)).slice(-8);
+ if(L.length){$('ch').innerHTML='<span class="mut">З щоденника:</span>'+L.map(t=>`<button>${esc(t)}</button>`).join('');$('ch').onclick=e=>{if(e.target.tagName==='BUTTON')$('tp').value=e.target.textContent}}}).catch(()=>{});
+function md(t){const [a,ans]=t.split(/\n##\s*Відповіді\s*\n/);const f=x=>{let h='',u=0;for(const l of x.split('\n')){const s=esc(l).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');if(/^- /.test(l)){if(!u){h+='<ul>';u=1}h+='<li>'+s.slice(2)+'</li>';continue}if(u){h+='</ul>';u=0}if(/^## /.test(l))h+='<h2>'+s.slice(3)+'</h2>';else if(/^&gt; /.test(s))h+='<blockquote>'+s.slice(5)+'</blockquote>';else if(l.trim())h+='<p>'+s+'</p>'}return h+(u?'</ul>':'')};return f(a)+(ans?'<details><summary>Відповіді</summary>'+f(ans)+'</details>':'')}
+const PAL=[['#ff4d4d','#ff9f1c'],['#ff9f1c','#d9b800'],['#1fb86a','#2ea8ff'],['#2ea8ff','#7a5cff'],['#7a5cff','#d946ef'],['#d946ef','#ff4d4d']];
+function show(d){data=d;sl=0;$('res').classList.remove('hide');
+ if(d.type==='slides')$('out').innerHTML=`<h1>${esc(d.title)}</h1>`+d.slides.map((s,i)=>`<div class="sl${i?'':' on'}" style="--a:${PAL[i%6][0]};--b:${PAL[i%6][1]}"><h2>${esc(s.title)}</h2><ul>${s.bullets.map(b=>`<li>${esc(b)}</li>`).join('')}</ul>${s.note?`<small>${esc(s.note)}</small>`:''}</div>`).join('')+`<div class="nvs noprint"><button class="tb" id="pv">←</button><span id="pn"></span><button class="tb" id="nx">→</button></div>`;
+ else $('out').innerHTML=`<h1>${esc(d.title)}</h1>`+md(d.text);
+ if(d.type==='slides'){const go=n=>{const a=[...document.querySelectorAll('.sl')];sl=Math.max(0,Math.min(a.length-1,n));a.forEach((x,i)=>x.classList.toggle('on',i===sl));$('pn').textContent=(sl+1)+' / '+a.length};$('pv').onclick=()=>go(sl-1);$('nx').onclick=()=>go(sl+1);go(0)}
+ $('res').scrollIntoView({behavior:'smooth'})}
+document.addEventListener('keydown',e=>{if(data&&data.type==='slides'&&!/INPUT|SELECT/.test(document.activeElement.tagName)){if(e.key==='ArrowRight')$('nx').click();if(e.key==='ArrowLeft')$('pv').click()}});
+$('gn').onclick=async()=>{const t=$('tp').value.trim();if(!t)return $('tp').focus();$('gn').disabled=true;$('gn').textContent='Створюю...';
+ try{const r=await fetch('/api/lesson',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({topic:t,level:$('lv').value,type:cur})}),j=await r.json();if(!r.ok)throw new Error(j.error||'Помилка AI');j.topic=t;j.level=$('lv').value;show(j)}catch(e){alert(e.message)}
+ $('gn').disabled=false;$('gn').textContent='Створити'};
+$('cp').onclick=()=>{if(!data)return;const t=data.type==='slides'?data.title+'\n\n'+data.slides.map((s,i)=>(i+1)+'. '+s.title+'\n'+s.bullets.map(b=>'- '+b).join('\n')).join('\n\n'):data.title+'\n\n'+data.text;navigator.clipboard.writeText(t).then(()=>alert('Скопійовано'))};
+$('sv').onclick=()=>{if(!data)return;S.unshift({...data,id:Date.now()});put();list();alert('Збережено')};
+function list(){$('ls').innerHTML=S.length?S.map(x=>`<div class="it"><b data-o="${x.id}">${esc(x.title)}</b><span class="mut">${TY[x.type][1]} · ${esc(x.level||'')}</span><button class="tb" data-d="${x.id}">Видалити</button></div>`).join(''):'<div class="mut">Збережених уроків поки немає.</div>'}
+$('ls').onclick=e=>{const o=e.target.dataset.o,d=e.target.dataset.d;if(o)show(S.find(x=>String(x.id)===o));if(d){S=S.filter(x=>String(x.id)!==d);put();list()}};list();
+</script>
+<script src="/ai-widget.js"></script>
+</body></html>
